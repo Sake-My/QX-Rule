@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-11-29T03:07:28.862Z
+# Generated at: 2026-11-30T03:36:20.292Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -20981,6 +20981,7 @@ host-suffix, sngb.ru, proxy
 host-suffix, snjulebu.com, proxy
 host-suffix, snk-corp.co.jp, proxy
 host-suffix, snk-corp.info, proxy
+host-suffix, snkesports.com, proxy
 host-suffix, snkplaymore.info, proxy
 host-suffix, snmc.io, proxy
 host-suffix, snow.me, proxy
