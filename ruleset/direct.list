@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-01T11:01:22.932Z
+# Generated at: 2026-12-02T17:39:39.641Z
 # Source: Loyalsoldier/v2ray-rules-dat release/direct-list.txt
 # Description: geosite:cn
 # Policy: direct
@@ -1501,8 +1501,6 @@ host-suffix, 123haiwai.com, direct
 host-suffix, 123hala.com, direct
 host-suffix, 123hao.com, direct
 host-suffix, 123huaiyun.com, direct
-host-suffix, 123juzi.com, direct
-host-suffix, 123juzi.net, direct
 host-suffix, 123kanfang.com, direct
 host-suffix, 123langlang.com, direct
 host-suffix, 123lm.com, direct
@@ -8542,6 +8540,7 @@ host-suffix, 95shubao.info, direct
 host-suffix, 95xiu.com, direct
 host-suffix, 95ye.com, direct
 host-suffix, 95yijing.com, direct
+host-suffix, 95ykf.com, direct
 host-suffix, 960123.com, direct
 host-suffix, 960638.com, direct
 host-suffix, 96090090.com, direct
@@ -19779,6 +19778,7 @@ host-suffix, chatnos.com, direct
 host-suffix, chatopera.com, direct
 host-suffix, chatppt.com, direct
 host-suffix, chatqp.net, direct
+host-suffix, chatterflycdn.com, direct
 host-suffix, chatvgx.com, direct
 host-suffix, chatyygpt.com, direct
 host-suffix, chawo.com, direct
@@ -20805,6 +20805,7 @@ host-suffix, chinahorse.org, direct
 host-suffix, chinahosesupply.com, direct
 host-suffix, chinahotelgz.com, direct
 host-suffix, chinahpa.org, direct
+host-suffix, chinahpsy.com, direct
 host-suffix, chinahqjjw.com, direct
 host-suffix, chinahr.com, direct
 host-suffix, chinahrt.com, direct
@@ -63525,6 +63526,7 @@ host-suffix, meiyue.com, direct
 host-suffix, meiyujt.net, direct
 host-suffix, meiyuko.com, direct
 host-suffix, meiyuwang.com, direct
+host-suffix, meizgd.com, direct
 host-suffix, meizhan.com, direct
 host-suffix, meizhandian.com, direct
 host-suffix, meizhanggui.cc, direct
@@ -72947,7 +72949,9 @@ host-suffix, qifeizn.com, direct
 host-suffix, qifeng-safety.com, direct
 host-suffix, qifeng.com, direct
 host-suffix, qifenxiao.com, direct
+host-suffix, qifu.com, direct
 host-suffix, qifu.me, direct
+host-suffix, qifu.tech, direct
 host-suffix, qifuip.com, direct
 host-suffix, qigonggate.com, direct
 host-suffix, qigongworld.net, direct
@@ -83079,6 +83083,7 @@ host-suffix, stylechina.com, direct
 host-suffix, styles-sys.com, direct
 host-suffix, stzc.com, direct
 host-suffix, stztz.com, direct
+host-suffix, stzy.com, direct
 host-suffix, stzzx.com, direct
 host-suffix, su-jiao.com, direct
 host-suffix, su-long.com, direct
@@ -90905,6 +90910,7 @@ host-suffix, victorybio.com, direct
 host-suffix, viczz.com, direct
 host-suffix, vid12060hl.com, direct
 host-suffix, viday.org, direct
+host-suffix, vidda.tv, direct
 host-suffix, videaba.com, direct
 host-suffix, videasoft.com, direct
 host-suffix, video-study.com, direct
