@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-02T17:39:39.641Z
+# Generated at: 2026-12-03T21:39:05.921Z
 # Source: Loyalsoldier/v2ray-rules-dat release/direct-list.txt
 # Description: geosite:cn
 # Policy: direct
@@ -36130,6 +36130,7 @@ host-suffix, gdokpackaging.com, direct
 host-suffix, gdolai.com, direct
 host-suffix, gdou.com, direct
 host-suffix, gdpace.com, direct
+host-suffix, gdpass.com, direct
 host-suffix, gdpcdz.com, direct
 host-suffix, gdpdd.com, direct
 host-suffix, gdpengquan.com, direct
@@ -41123,6 +41124,7 @@ host-suffix, gzmould.com, direct
 host-suffix, gzmpc.com, direct
 host-suffix, gzmri.com, direct
 host-suffix, gzmstech.com, direct
+host-suffix, gzmtr.cc, direct
 host-suffix, gzmtr.com, direct
 host-suffix, gzmtrticket.com, direct
 host-suffix, gzmylike.com, direct
@@ -79338,6 +79340,7 @@ host-suffix, shenzheninvestment.com, direct
 host-suffix, shenzhenjgw.com, direct
 host-suffix, shenzhenlianhua.com, direct
 host-suffix, shenzhenmakerfaire.com, direct
+host-suffix, shenzhenmc.com, direct
 host-suffix, shenzhenshouxin.com, direct
 host-suffix, shenzhenshuixie.com, direct
 host-suffix, shenzhentong.com, direct
@@ -103204,6 +103207,7 @@ host-suffix, yoyojlb.com, direct
 host-suffix, yoyokko.com, direct
 host-suffix, yoyoogo.com, direct
 host-suffix, yoyosc.com, direct
+host-suffix, yoyoticket.com, direct
 host-suffix, yoyotown.com, direct
 host-suffix, yoyou.com, direct
 host-suffix, yoytang.com, direct

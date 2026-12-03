@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-02T17:39:39.641Z
+# Generated at: 2026-12-03T21:39:05.921Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -23682,6 +23682,7 @@ host-suffix, viacomcbspressexpress.com, proxy
 host-suffix, viber.co, proxy
 host-suffix, viber.com, proxy
 host-suffix, viber.me, proxy
+host-suffix, vibes.ai, proxy
 host-suffix, victimsofcommunism.org, proxy
 host-suffix, vid.me, proxy
 host-suffix, vidble.com, proxy
@@ -25925,6 +25926,7 @@ host-suffix, yazhouse8.com, proxy
 host-suffix, yb-payment.ru, proxy
 host-suffix, yccdn.ru, proxy
 host-suffix, yclients.com, proxy
+host-suffix, yclients.ru, proxy
 host-suffix, ycombinator.com, proxy
 host-suffix, ydb.tech, proxy
 host-suffix, ydn.com.tw, proxy
