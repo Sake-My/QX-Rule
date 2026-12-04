@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-03T21:39:05.921Z
+# Generated at: 2026-12-04T11:08:21.877Z
 # Source: Loyalsoldier/v2ray-rules-dat release/direct-tld-list.txt
 # Description: geosite:tld-cn and related direct TLDs
 # Policy: direct
@@ -18,7 +18,6 @@ host-suffix, tmall, direct
 host-suffix, unicom, direct
 host-suffix, wang, direct
 host-suffix, weibo, direct
-host-suffix, xihuan, direct
 host-suffix, xn--1qqw23a, direct
 host-suffix, xn--3bst00m, direct
 host-suffix, xn--3ds443g, direct

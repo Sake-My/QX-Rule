@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-03T21:39:05.921Z
+# Generated at: 2026-12-04T11:08:21.877Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -18003,6 +18003,7 @@ host-suffix, paysitesreviews.net, proxy
 host-suffix, paywb.com, proxy
 host-suffix, paywb.ru, proxy
 host-suffix, payypal.com, proxy
+host-suffix, payzonaecom.com, proxy
 host-suffix, pbabes.com, proxy
 host-suffix, pbjar1205.pro, proxy
 host-suffix, pbs.org, proxy
