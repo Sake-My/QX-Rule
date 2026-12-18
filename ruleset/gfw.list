@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-17T02:37:54.982Z
+# Generated at: 2026-12-18T01:36:58.434Z
 # Source: Loyalsoldier/v2ray-rules-dat release/gfw.txt
 # Description: geosite:gfw
 # Policy: proxy
@@ -2566,6 +2566,7 @@ host-suffix, mo.nightlife141.com, proxy
 host-suffix, mobatek.net, proxy
 host-suffix, mobile01.com, proxy
 host-suffix, mobileways.de, proxy
+host-suffix, mobilism.org, proxy
 host-suffix, moby.to, proxy
 host-suffix, mod.io, proxy
 host-suffix, modernchinastudies.org, proxy

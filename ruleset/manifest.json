@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:37:54.982Z",
+  "generatedAt": "2026-12-18T01:36:58.434Z",
   "upstream": "https://github.com/Loyalsoldier/v2ray-rules-dat/tree/release",
   "policies": {
     "proxy": "proxy",
@@ -13,15 +13,15 @@
       "source": "combined",
       "output": "ruleset/loyalsoldier-qx.list",
       "policy": "mixed",
-      "rules": 351709,
-      "skipped": 158
+      "rules": 351581,
+      "skipped": 154
     },
     {
       "name": "reject",
       "source": "reject-list.txt",
       "output": "ruleset/reject.list",
       "policy": "reject",
-      "rules": 215720,
+      "rules": 216115,
       "skipped": 0
     },
     {
@@ -61,7 +61,7 @@
       "source": "proxy-list.txt",
       "output": "ruleset/proxy.list",
       "policy": "proxy",
-      "rules": 27322,
+      "rules": 26857,
       "skipped": 151
     },
     {
@@ -77,15 +77,15 @@
       "source": "direct-list.txt",
       "output": "ruleset/direct.list",
       "policy": "direct",
-      "rules": 108652,
-      "skipped": 7
+      "rules": 108322,
+      "skipped": 3
     },
     {
       "name": "china-list",
       "source": "china-list.txt",
       "output": "ruleset/china-list.list",
       "policy": "direct",
-      "rules": 107877,
+      "rules": 107839,
       "skipped": 0
     },
     {
@@ -93,7 +93,7 @@
       "source": "gfw.txt",
       "output": "ruleset/gfw.list",
       "policy": "proxy",
-      "rules": 4489,
+      "rules": 4490,
       "skipped": 0
     },
     {
