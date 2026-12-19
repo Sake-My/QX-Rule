@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-18T01:36:58.434Z
+# Generated at: 2026-12-19T01:28:29.006Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -13001,6 +13001,7 @@ host-suffix, itmedia.co.jp, proxy
 host-suffix, itnel.com, proxy
 host-suffix, itools.info, proxy
 host-suffix, itripto.com, proxy
+host-suffix, itsacg.com, proxy
 host-suffix, itsbetterwhenyouwinit.com, proxy
 host-suffix, itsfuck.com, proxy
 host-suffix, itshidden.com, proxy

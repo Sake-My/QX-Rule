@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-18T01:36:58.434Z
+# Generated at: 2026-12-19T01:28:29.006Z
 # Source: Loyalsoldier/v2ray-rules-dat release/gfw.txt
 # Description: geosite:gfw
 # Policy: proxy
@@ -1139,6 +1139,7 @@ host-suffix, eesti.ee, proxy
 host-suffix, eevpn.com, proxy
 host-suffix, efksoft.com, proxy
 host-suffix, efukt.com, proxy
+host-suffix, ehgt.org, proxy
 host-suffix, eic-av.com, proxy
 host-suffix, eireinikotaerukai.com, proxy
 host-suffix, eksisozluk.com, proxy
@@ -2151,6 +2152,7 @@ host-suffix, itch.io, proxy
 host-suffix, itemfix.com, proxy
 host-suffix, itiger.com, proxy
 host-suffix, itigerup.com, proxy
+host-suffix, itsacg.com, proxy
 host-suffix, itshidden.com, proxy
 host-suffix, itweet.net, proxy
 host-suffix, iuhrdf.org, proxy
@@ -2719,6 +2721,7 @@ host-suffix, nfsc.press, proxy
 host-suffix, nfscofficial.com, proxy
 host-suffix, nftstorage.link, proxy
 host-suffix, nga.mil, proxy
+host-suffix, nhentai.com, proxy
 host-suffix, nhentai.net, proxy
 host-suffix, nic.cz.cc, proxy
 host-suffix, nic.gov, proxy
