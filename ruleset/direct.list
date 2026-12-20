@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-19T01:28:29.006Z
+# Generated at: 2026-12-20T01:14:28.800Z
 # Source: Loyalsoldier/v2ray-rules-dat release/direct-list.txt
 # Description: geosite:cn
 # Policy: direct
@@ -33046,6 +33046,7 @@ host-suffix, flaredup.com, direct
 host-suffix, flash8.net, direct
 host-suffix, flash8f.com, direct
 host-suffix, flashcat.cloud, direct
+host-suffix, flashduty.com, direct
 host-suffix, flashgame163.com, direct
 host-suffix, flashgene.com, direct
 host-suffix, flashkrypton.com, direct
