@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-24T02:50:10.987Z
+# Generated at: 2026-12-25T02:41:04.013Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -3651,6 +3651,7 @@ host-suffix, binance.us, proxy
 host-suffix, binance.vision, proxy
 host-suffix, binanceapi.com, proxy
 host-suffix, binancecnt.com, proxy
+host-suffix, binancefuture.com, proxy
 host-suffix, binanceru.net, proxy
 host-suffix, binancezh.be, proxy
 host-suffix, binancezh.biz, proxy
@@ -6611,6 +6612,7 @@ host-suffix, delltechcenter.com, proxy
 host-suffix, delltechnologies.com, proxy
 host-suffix, delltechnologiescapital.com, proxy
 host-suffix, delltechnologiesworld.com, proxy
+host-suffix, delta-dubbing.online, proxy
 host-suffix, deltacredit.ru, proxy
 host-suffix, deluxe.com.hk, proxy
 host-suffix, delvenetworks.com, proxy
@@ -19622,6 +19624,7 @@ host-suffix, redditmedia.com, proxy
 host-suffix, redditspace.com, proxy
 host-suffix, redditstatic.com, proxy
 host-suffix, redditstatus.com, proxy
+host-suffix, reddituploads.com, proxy
 host-suffix, redfaptube.com, proxy
 host-suffix, redgifs.com, proxy
 host-suffix, redhat.com, proxy
@@ -23666,6 +23669,7 @@ host-suffix, ventureswell.com, proxy
 host-suffix, veporn.com, proxy
 host-suffix, vepornhd.club, proxy
 host-suffix, veporno.net, proxy
+host-suffix, vercel-analytics.com, proxy
 host-suffix, vercel-dns.com, proxy
 host-suffix, vercel-insights.com, proxy
 host-suffix, vercel-status.com, proxy
@@ -23675,6 +23679,7 @@ host-suffix, vercel.blog, proxy
 host-suffix, vercel.com, proxy
 host-suffix, vercel.dev, proxy
 host-suffix, vercel.events, proxy
+host-suffix, vercel.link, proxy
 host-suffix, vercel.live, proxy
 host-suffix, vercel.pub, proxy
 host-suffix, vercel.sh, proxy
