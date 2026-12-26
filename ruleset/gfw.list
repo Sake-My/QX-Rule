@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-25T02:41:04.013Z
+# Generated at: 2026-12-26T02:28:45.955Z
 # Source: Loyalsoldier/v2ray-rules-dat release/gfw.txt
 # Description: geosite:gfw
 # Policy: proxy
@@ -1525,6 +1525,7 @@ host-suffix, gizlen.net, proxy
 host-suffix, gjczz.com, proxy
 host-suffix, glarity.app, proxy
 host-suffix, glass8.eu, proxy
+host-suffix, gle, proxy
 host-suffix, global.bing.com, proxy
 host-suffix, global.ssl.fastly.net, proxy
 host-suffix, globaljihad.net, proxy
@@ -1566,6 +1567,8 @@ host-suffix, goodnewsnetwork.org, proxy
 host-suffix, goodreaders.com, proxy
 host-suffix, goodreads.com, proxy
 host-suffix, goofind.com, proxy
+host-suffix, goog, proxy
+host-suffix, google, proxy
 host-suffix, google.ac, proxy
 host-suffix, google.ad, proxy
 host-suffix, google.ae, proxy
@@ -4154,6 +4157,7 @@ host-suffix, weights.com, proxy
 host-suffix, weijingsheng.org, proxy
 host-suffix, weiming.info, proxy
 host-suffix, weisuo.ws, proxy
+host-suffix, welib.gl, proxy
 host-suffix, welt.de, proxy
 host-suffix, wemigrate.org, proxy
 host-suffix, wengewang.org, proxy
