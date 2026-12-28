@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:44:49.252Z",
+  "generatedAt": "2026-12-28T02:15:28.335Z",
   "upstream": "https://github.com/Loyalsoldier/v2ray-rules-dat/tree/release",
   "policies": {
     "proxy": "proxy",
@@ -13,7 +13,7 @@
       "source": "combined",
       "output": "ruleset/loyalsoldier-qx.list",
       "policy": "mixed",
-      "rules": 353600,
+      "rules": 354010,
       "skipped": 154
     },
     {
@@ -21,7 +21,7 @@
       "source": "reject-list.txt",
       "output": "ruleset/reject.list",
       "policy": "reject",
-      "rules": 218275,
+      "rules": 218685,
       "skipped": 0
     },
     {
