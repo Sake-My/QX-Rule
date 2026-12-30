@@ -1,6 +1,6 @@
 # Lines that could not be converted to Quantumult X filter rules.
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
-# Generated at: 2026-12-29T04:18:05.051Z
+# Generated at: 2026-12-30T02:52:31.659Z
 
 regexp:(^|\.)13mei[5-7]\.buzz$
 regexp:(^|\.)18j[efg]\.life$
@@ -153,3 +153,4 @@ regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 regexp:^epicgames-download\d\.akamaized\.net$
 regexp:^ewcdn[0-9]+\.nowe\.com$
 regexp:^hses[1-7]?\.akamaized\.net$
+regexp:^productionresultssa\d+\.blob\.core\.windows\.net$
