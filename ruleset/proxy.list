@@ -1,5 +1,5 @@
 # Quantumult X rules
-# Generated at: 2026-12-31T02:52:13.115Z
+# Generated at: 2027-01-01T02:58:49.172Z
 # Source: Loyalsoldier/v2ray-rules-dat release/proxy-list.txt
 # Description: geosite:geolocation-!cn
 # Policy: proxy
@@ -23085,6 +23085,7 @@ host-suffix, tsumino.com, proxy
 host-suffix, tsundora.com, proxy
 host-suffix, tsuradou.noonvob.com, proxy
 host-suffix, tsyum.com, proxy
+host-suffix, tt.ru, proxy
 host-suffix, tt1069.com, proxy
 host-suffix, ttcdn-us.com, proxy
 host-suffix, ttl.com.tw, proxy
